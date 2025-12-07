@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Copy of BunnyLift AR",
+  "description": "An interactive AR experience where you can lift a virtual rabbit using hand gestures, powered by MediaPipe for tracking and Gemini Live API for voice/personality.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
